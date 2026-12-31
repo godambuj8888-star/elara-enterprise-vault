@@ -1,0 +1,13 @@
+# ELARA Seed MCP (`elara-seed-mcp`)
+
+A lightweight Model Context Protocol (MCP) blueprint that lets any MCP-compatible AI assistant adopt the **ELARA Enterprise Vault (V9 + SOP-01 to SOP-14)** as a read-only governance layer.
+
+## Exposed Capabilities
+- **Resources:** Read-only access to the MBA Emperor Charter, V9 Single-Point Hub, and `SOP-01` to `SOP-14`.
+- **Prompts:** Governance templates enforcing `Maker != Checker != Approver` across drafts, reviews, and handoffs.
+- **Tools:** Structured `18:00 IST` Daily Closeout Gate checklist generator and audit log formatter.
+
+## Design Posture
+- Least-privilege, read-only by default
+- Zero vendor lock-in; works across any MCP-compatible client
+- Authored and maintained by **Ambuj**
