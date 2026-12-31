@@ -1,0 +1,29 @@
+# SOP-XX: [Title]
+
+- **Version:** v9.0.0
+- **Domain:** [Operations / Finance / Quality / Audit / Handover / Sovereign Control]
+- **Owner (Maker):** [Role]
+- **Verifier (Checker):** [Role]
+- **Approver:** [Role]
+- **Daily Closeout Gate:** 18:00 IST
+
+## 1. Purpose
+[One sentence defining what silent friction or risk this SOP eliminates.]
+
+## 2. Scope
+Applies to all global desks, partner teams, and AI-assisted workflows handling [process].
+
+## 3. Dual-Track Control (`Maker != Checker != Approver`)
+1. **Maker:** Drafts the record, action, or output.
+2. **Checker:** Independently validates facts, lineage, and completeness.
+3. **Approver:** Grants final sign-off before execution or release.
+
+## 4. Procedure
+1. Step 1
+2. Step 2
+3. Step 3
+
+## 5. 18:00 IST Closeout Check
+- [ ] All open items assigned an explicit owner
+- [ ] Evidence/artifacts linked inside the vault
+- [ ] Unresolved items escalated cleanly before next-day start
